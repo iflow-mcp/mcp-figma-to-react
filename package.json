@@ -1,8 +1,11 @@
 {
-  "name": "mcp-figma-to-react",
+  "name": "@iflow-mcp/mcp-figma-to-react",
   "version": "1.0.0",
   "description": "MCP server for converting Figma designs to React components",
   "main": "dist/index.js",
+  "bin": {
+    "mcp-figma-to-react": "dist/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc",
